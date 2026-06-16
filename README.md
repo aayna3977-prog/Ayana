@@ -11,3 +11,14 @@ GitHub
 2026
 
 this line was added from GitHub
+
+
+
+
+
+name: Aidana Yeerlan
+
+age: 20
+
+hobby: movie watching 
+
